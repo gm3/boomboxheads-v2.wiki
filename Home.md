@@ -1,3 +1,5 @@
+![BoomboxheadArt](https://user-images.githubusercontent.com/7612104/230920531-9974c809-e2ca-43ae-ab4c-894a8dc5b588.jpg)
+
 Welcome to the boomboxheads-v2 wiki! Here you can find helpful information about the project! If  you have any questions please feel free reach out!
 
 What is boomboxheads v2?
